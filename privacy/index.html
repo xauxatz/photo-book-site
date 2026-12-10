@@ -16,7 +16,7 @@
   <!-- Source: docs/privacy-policy-draft.md in the app repository (decision 51). Flip-through links added 2026-11-24
        (decision 114); email and rewards aren't live. -->
   <h1>Privacy policy</h1>
-  <p class="updated">Last updated: 3 December 2026 (ad measurement added, from version 1.1)</p>
+  <p class="updated">Last updated: 10 December 2026 (ad measurement changed, from version 1.1.1)</p>
   <p>AI Photo Book is made by <strong>Danger Island ApS</strong>, Th. Staunings Vej 48, 9210 Aalborg SØ, Denmark,
     CVR 32556736 ("we"). Questions about privacy: <a href="mailto:info@photo-book.ai">info@photo-book.ai</a>.</p>
 
@@ -27,8 +27,8 @@
         the phone. We never receive your photos, thumbnails or anything the app works out about them. The one
         exception is a book you choose to share as a flip-through link: its pages, for 30 days (section 7).</li>
       <li><strong>No account, no ads in the app.</strong> The app works without signing up. Anonymous usage counts only if
-        you say yes (section 8). Ad measurement with AppsFlyer and Meta only if you allow tracking when iOS asks
-        (section 9).</li>
+        you say yes (section 8). Ad measurement with AppsFlyer and Meta, with your advertising ID only if you allow
+        tracking when iOS asks; you can turn it off in the app (section 9).</li>
       <li>The few things that do leave the phone are listed below, each with what is sent, to whom and why.</li>
     </ul>
   </div>
@@ -118,34 +118,38 @@
   </ul>
   <p>The legal basis is your consent (GDPR Art. 6(1)(a)).</p>
 
-  <h3>9. Ad measurement with AppsFlyer and Meta (only if you allow tracking)</h3>
+  <h3>9. Ad measurement with AppsFlyer and Meta</h3>
   <p>We advertise the app, for example on Facebook and Instagram, and want to know which ads work. After you give the
-    app access to your photos, it explains this once, and then iOS asks whether AI Photo Book may track you. Only if
-    you tap <strong>Allow</strong> does the app start AppsFlyer’s measurement tool. If you tap “Ask App Not to Track”,
-    nothing is sent to AppsFlyer or Meta, and the app works exactly the same.</p>
+    app access to your photos (or decline), it explains this once, and then iOS asks whether AI Photo Book may track
+    you. Once you have answered, the app starts AppsFlyer’s measurement tool. If you tap <strong>Allow</strong>, your
+    device’s advertising identifier (IDFA) goes with it; if you tap “Ask App Not to Track”, it doesn’t, and the
+    measurement uses only the identifiers listed below. You can turn ad measurement off in the app at any time.</p>
   <ul>
     <li><strong>What is sent:</strong> that the app was installed and opened, and when you buy a book: the product, its
-      price and currency. With it go your device’s advertising identifier (IDFA) and the app’s identifier for your
-      device (IDFV), your IP address, and the device model and iOS version. Never photos, thumbnails, what the app works
-      out about your photos, trip names, places, dates, names or book texts.</li>
+      price and currency. With it go the app’s identifier for your device (IDFV), your IP address, and the device
+      model and iOS version, and the advertising identifier (IDFA) only if you allowed tracking. Never photos,
+      thumbnails, what the app works out about your photos, trip names, places, dates, names or book texts.</li>
     <li><strong>Why:</strong> to see which ads lead to installs and purchases, and to spend less on ads that don’t.</li>
     <li><strong>Recipients:</strong> AppsFlyer UK Ltd., Medius House, 2 Sheraton St., Soho, London W1F 8FL, United
       Kingdom (part of the AppsFlyer group, based in Israel), our processor for ad measurement under a data processing
       agreement, with its data centres in the EU (Dublin, Ireland and St. Ghislain, Belgium). AppsFlyer passes the install
       and purchases on to Meta Platforms Ireland Ltd., which runs our ads on Facebook and Instagram and uses this under its
-      own terms. The EU Commission recognises the United Kingdom and Israel as giving adequate protection.</li>
+      own terms. If you didn’t allow tracking, Meta uses it only in aggregated form (Aggregated Event Measurement). The EU
+      Commission recognises the United Kingdom and Israel as giving adequate protection.</li>
     <li><strong>How long:</strong> AppsFlyer keeps user-level data for a limited period that depends on the ad
       partner, and anonymous, aggregated reports for up to 25 months. Meta keeps what it receives as its own privacy
       policy says.</li>
-    <li><strong>Changing your mind:</strong> iOS Settings → Privacy &amp; Security → Tracking → AI Photo Book (or
-      Settings → Privacy → Ad measurement in the app, which opens it). When tracking is off, the app stops AppsFlyer
-      and sends nothing more.</li>
+    <li><strong>Changing your mind:</strong> in the app, Settings → Privacy → Ad measurement: off stops AppsFlyer and
+      sends nothing more. Whether the advertising identifier goes with it: iOS Settings → Privacy &amp; Security →
+      Tracking → AI Photo Book (or the Tracking row in the app, which opens it).</li>
   </ul>
-  <p>The legal basis is your consent, given in Apple’s tracking question (GDPR Art. 6(1)(a)).</p>
+  <p>The legal basis: with the advertising identifier, your consent given in Apple’s tracking question (GDPR Art.
+    6(1)(a)); without it, our legitimate interest in knowing which ads work (Art. 6(1)(f)), which you can object to at any
+    time with the switch in the app.</p>
 
   <h2>What we don't do</h2>
   <p>No ads in the app, no selling of data, no sharing with data brokers, no tracking across apps or websites except
-    the ad measurement you may allow (section 9), no analytics beyond the anonymous counts you may agree to (section 8),
+    the ad measurement in section 9, no analytics beyond the anonymous counts you may agree to (section 8),
     no crash reports that upload data, and no face recognition beyond what your iPhone does on the phone to compare
     faces within your own photos.</p>
   <p>Apple may send us crash reports and usage numbers from people who chose to share them with app developers in their
@@ -155,7 +159,8 @@
   <p>Place names and purchases: what is needed to provide the app you chose to use (Art. 6(1)(b)).</p>
   <p>Finding people: your explicit consent, asked the first time you open People (Art. 9(2)(a)). You can withdraw it at
     any time in Settings, which deletes the measurements.</p>
-  <p>Usage counts and ad measurement: your consent (Art. 6(1)(a)), withdrawn at any time as sections 8 and 9 say.</p>
+  <p>Usage counts: your consent (Art. 6(1)(a)), withdrawn at any time as section 8 says. Ad measurement: as section 9
+    says.</p>
 
   <h2>Your rights</h2>
   <p>You can ask us for access to, correction of, deletion of or a copy of data we hold about you, and object to or
